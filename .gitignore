@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Node / React Native
+node_modules/
+.expo/
+.expo-shared/
+*.orig.*
+web-build/
+dist/
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data
+data/*.csv
+data/*.xlsx
+
+# Docker volumes
+mongo_data/
